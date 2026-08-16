@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealWise - Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="brand">MealWise</div>
+        <nav>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="calculator.html" class="nav-link">Calculator</a>
+            <a href="login.html" class="nav-link">Login</a>
+            <a href="guide.html" class="nav-link active">Guide</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card">
+            <h2>Age-Based Nutrition Guidelines</h2>
+            <table>
+                <tr><th>Age Group</th> <th>Protein</th><th>Carbs</th><th>Fat</th><th>Minerals</th></tr>
+                <tr><td>18-25 years</td><td>High</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                <tr><td>26-35 years</td><td>Medium</td><td>Low</td><td>Medium</td><td>High</td></tr>
+                <tr><td>36+ years</td><td>Medium</td><td>Low</td><td>Low</td><td>High</td></tr>
+            </table>
+        </div>
+    </main>
+
+    <main>
+        <div class="card">
+            <h2>Food Nutrition Table</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Food</th>
+                        <th>Protein (g)</th>
+                        <th>Carb (g)</th>
+                        <th>Fat (g)</th>
+                        <th>Minerals (g)</th>
+                        <th>Price (BDT)</th>
+                    </tr>
+                </thead>
+                <tbody id="foodTable">
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>MealWise - Smart Meal Budget Planner</footer>
+    <script src="guide.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealWise - Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="brand">MealWise</div>
+        <nav>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="calculator.html" class="nav-link active">Calculator</a>
+            <a href="login.html" class="nav-link">Login</a>
+            <a href="guide.html" class="nav-link">Guide</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card">
+            <h2>Calculator</h2>
+
+            <label for="ageInput">Age (10-80 years)</label><br>
+            <input type="number" id="ageInput" placeholder="e.g. 22"> <br>
+
+            <label for="budgetInput">Daily Budget (minimum 150 BDT)</label><br>
+            <input type="number" id="budgetInput" placeholder="e.g. 200"> <br>
+
+            <label>Select Food Items</label>
+            <div id="foodGrid"></div>
+
+            <button class="btn" id="calcBtn">Calculate</button>
+            <button class="btn" id="resetBtn">Reset</button>
+
+            <div id="errorBox"></div>
+            <div id="resultsBox"></div>
+
+        </div>
+
+    </main>
+    <footer>MealWise - Smart Meal Budget Planner</footer>
+    <script src="calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealWise - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">MealWise</div>
+        <nav>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="calculator.html" class="nav-link">Calculator</a>
+            <a href="login.html" class="nav-link active">Login</a>
+            <a href="guide.html" class="nav-link">Guide</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card" style="max-width: 380px; margin: 0 auto;">
+            <h2>Login</h2>
+
+            <label for="usernameInput">Username</label>
+            <input type="text" id="usernameInput" placeholder="student">
+
+            <label for="passwordInput">Password</label>
+            <input type="password" id="passwordInput" placeholder="1234"><br>
+            <button class="btn" id="loginBtn">Login</button>
+
+            <div id="loginError"></div><br>
+            <h5>Default login: student / 1234</h5>
+        </div>
+    </main>
+    <footer>MealWise - Smart Meal Budget Planner</footer>
+    <script src="login.js"></script>
+</body>
+</html>
